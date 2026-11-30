@@ -2,14 +2,15 @@
 
 Узнай, кого прокачивать, какие отряды собрать и чем заняться в Genshin Impact. Приложение получает данные твоего аккаунта HoYoLAB и готовит запрос для ChatGPT.
 
-> Первая версия: 0.1.0 RC5 · Early Access · Windows x64. Публикация архива ожидается.
+> Актуальная версия: 0.1.0 RC5 · Early Access · Windows x64.
+
+**[⬇️ Скачать GenshinSync (81,5 МиБ)](https://github.com/Octopus-inc/GenshinSync-updates/releases/download/v0.1.0-rc5/GenshinSync-0.1.0-rc5-win-x64.zip)** · [Все версии](https://github.com/Octopus-inc/GenshinSync-updates/releases)
 
 ## 1. 📦 Установка
 
-1. Открой [Releases](https://github.com/Octopus-inc/GenshinSync-updates/releases).
-2. Скачай архив `GenshinSync-0.1.0-rc5-win-x64.zip` из раздела **Assets**.
-3. Распакуй весь архив в отдельную папку.
-4. Запусти `GenshinSyncDesktop.exe`.
+1. Скачай архив по ссылке выше.
+2. Распакуй его целиком в отдельную папку.
+3. Запусти `GenshinSyncDesktop.exe`.
 
 ## 2. 🔑 Подключение аккаунта
 
