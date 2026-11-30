@@ -4,7 +4,15 @@
 
 > Актуальная версия: 0.1.0 RC5 · Early Access · Windows x64.
 
-**[⬇️ Скачать GenshinSync (81,5 МиБ)](https://github.com/Octopus-inc/GenshinSync-updates/releases/download/v0.1.0-rc5/GenshinSync-0.1.0-rc5-win-x64.zip)** · [Все версии](https://github.com/Octopus-inc/GenshinSync-updates/releases)
+## ⬇️ Скачать (Assets)
+
+| Файл | Размер |
+| --- | ---: |
+| **[GenshinSync для Windows x64 (.zip)](https://github.com/Octopus-inc/GenshinSync-updates/releases/download/v0.1.0-rc5/GenshinSync-0.1.0-rc5-win-x64.zip)** | 81,5 МиБ |
+
+[Все версии](https://github.com/Octopus-inc/GenshinSync-updates/releases) · [Контрольная сумма SHA-256](https://github.com/Octopus-inc/GenshinSync-updates/releases/tag/v0.1.0-rc5)
+
+
 
 ## 1. 📦 Установка
 
