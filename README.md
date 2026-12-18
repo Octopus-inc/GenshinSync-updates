@@ -6,9 +6,12 @@
 
 ## ⬇️ Скачать (Assets)
 
-| Файл | Размер |
-| --- | ---: |
-| **[GenshinSync для Windows x64 (.zip)](https://github.com/Octopus-inc/GenshinSync-updates/releases/download/v0.1.1/GenshinSync-0.1.1-win-x64.zip)** | 81,5 МиБ |
+<div align="center">
+  <table align="center">
+    <thead><tr><th>Файл</th><th>Размер</th></tr></thead>
+    <tbody><tr><td><strong><a href="https://github.com/Octopus-inc/GenshinSync-updates/releases/download/v0.1.1/GenshinSync-0.1.1-win-x64.zip">GenshinSync для Windows x64 (.zip)</a></strong></td><td align="right">81,5 МиБ</td></tr></tbody>
+  </table>
+</div>
 
 [Все версии](https://github.com/Octopus-inc/GenshinSync-updates/releases) · [Контрольная сумма SHA-256](https://github.com/Octopus-inc/GenshinSync-updates/releases/tag/v0.1.1)
 
@@ -24,7 +27,9 @@ GenshinSync — бесплатный независимый проект. Ваш
 
 Отсканируйте QR-код или перейдите по ссылке и укажите любую удобную сумму.
 
-[![QR-код для добровольной поддержки через СБП](assets/support-sbp.svg)](https://c2c.cbrpay.ru/BS1I005VBM6QQL409UR9LG5U9EBSRFM6)
+<p align="center">
+  <a href="https://c2c.cbrpay.ru/BS1I005VBM6QQL409UR9LG5U9EBSRFM6"><img src="assets/support-sbp.svg" alt="QR-код для добровольной поддержки через СБП" width="240" height="240"></a>
+</p>
 
 Поддержка полностью добровольна и не влияет на доступ к функциям приложения. Спасибо!
 
